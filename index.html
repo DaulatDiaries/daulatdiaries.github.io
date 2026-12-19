@@ -54,7 +54,7 @@ footer{padding:36px 0 56px;border-top:1px solid var(--line)}
 <body>
 <header><div class="wrap"><nav>
 <a class="brand serif" href="#top">DAULAT DIARIES</a>
-<ul><li><a href="#lessons">Lessons</a></li><li><a href="#pdf">Free PDF</a></li><li><a href="#follow">Follow</a></li></ul>
+<ul><li><a href="#lessons">Lessons</a></li><li><a href="#pdf">Free PDF</a></li><li><a href="#members">Members</a></li><li><a href="#follow">Follow</a></li><li><a href="app.html#login">Log in</a></li></ul>
 </nav></div></header>
 
 <main id="top">
@@ -62,7 +62,7 @@ footer{padding:36px 0 56px;border-top:1px solid var(--line)}
 <p class="kicker">LEARNING IN PUBLIC · FINANCE</p>
 <h1 class="serif">Zero se finance.<br>Ek din, ek lesson.</h1>
 <p class="lead">मैं रोज़ पैसे की एक नई बात सीखता हूँ और वही आपको सरल भाषा में समझाता हूँ। मैं expert नहीं, एक learner हूँ, और पूरी journey आपके साथ शेयर कर रहा हूँ।</p>
-<div class="btns"><a class="btn p" href="#lessons">Read Chapter 1</a><a class="btn s" href="#pdf">Get the free PDF</a></div>
+<div class="btns"><a class="btn p" href="#lessons">Read Chapter 1</a><a class="btn s" href="#pdf">Get the free PDF</a><a class="btn s" href="app.html">Join free</a></div>
 </div>
 
 <section id="lessons"><div class="wrap">
@@ -104,6 +104,19 @@ footer{padding:36px 0 56px;border-top:1px solid var(--line)}
 </div>
 </div></section>
 
+<section id="members"><div class="wrap">
+<p class="kicker">FREE MEMBER AREA</p>
+<h2 class="serif">Learn with a daily plan</h2>
+<p class="sub">Create a free account to get more than the public lessons.</p>
+<div class="follow">
+<a href="app.html"><strong>Daily eBook</strong><span>One short chapter every day, from basics to investing.</span></a>
+<a href="app.html"><strong>Articles</strong><span>A welcome article and new reads, in simple language.</span></a>
+<a href="app.html"><strong>My learning plan</strong><span>Set your goal, see your emergency fund range, keep notes.</span></a>
+<a href="app.html"><strong>Track progress</strong><span>See which chapters you have read.</span></a>
+</div>
+<p style="margin-top:24px"><a class="btn p" href="app.html">Join free</a> <a class="btn s" href="app.html#login">Log in</a></p>
+</div></section>
+
 <section id="follow"><div class="wrap">
 <p class="kicker">JOIN THE JOURNEY</p>
 <h2 class="serif">Follow along</h2>
@@ -122,5 +135,8 @@ footer{padding:36px 0 56px;border-top:1px solid var(--line)}
 <p class="note"><strong>Educational content only.</strong> Nothing on this website is investment advice or a recommendation to buy or sell any stock, fund or crypto asset. Examples and numbers are for learning, so please verify rules and rates with official sources such as SEBI, RBI and AMFI before making decisions.</p>
 <p class="note">© Daulat Diaries</p>
 </div></footer>
+<script type="module">
+try{const k=new Date().toISOString().slice(0,10);if(localStorage.getItem("dd_v")!==k){const{cfg}=await import("./firebase-config.js");if(!cfg.apiKey.startsWith("PASTE")){const V="https://www.gstatic.com/firebasejs/10.14.1/";const{initializeApp}=await import(V+"firebase-app.js");const{getFirestore,doc,setDoc,increment}=await import(V+"firebase-firestore.js");await setDoc(doc(getFirestore(initializeApp(cfg)),"stats",k),{visits:increment(1)},{merge:true});localStorage.setItem("dd_v",k)}}}catch(e){}
+</script>
 </body>
 </html>
